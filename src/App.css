@@ -12,3 +12,45 @@
   font-size: calc(10px + 2vmin);
   color: white;
 }
+
+.About {
+  background-color: #0f172a ;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.About-box {
+  text-align:justify;
+  display: flex;
+  flex-direction: column;
+  min-height: 50vh;
+  max-width: 800px;
+  background-color: #111827;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  font-size: 20px;
+}
+
+.About-box h3 {
+  color: #38bdf8;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.About-box ul li {
+  font-size: 19px;
+}
+
+.intro {
+  color: #f9fafb;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
